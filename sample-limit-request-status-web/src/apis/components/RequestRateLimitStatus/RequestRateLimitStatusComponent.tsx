@@ -17,11 +17,8 @@ const dateTimeOptions: Intl.DateTimeFormatOptions = {
   fractionalSecondDigits: 3,
 };
 
-interface RequestRateLimitStatusComponentProps {}
-const RequestRateLimitStatusComponent: React.FC<
-  RequestRateLimitStatusComponentProps
-> = ({}) => {
-  const { apiConfiguration, setApiConfiguration } = useApiConfiguration();
+const RequestRateLimitStatusComponent = () => {
+  const { apiConfiguration } = useApiConfiguration();
 
   const requestRateLimitStatusApi = useMemo(() => {
     return new RequestRateLimitStatusApi(apiConfiguration);
